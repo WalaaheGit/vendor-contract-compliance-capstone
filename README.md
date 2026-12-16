@@ -155,3 +155,15 @@ It provides a foundation for investigating automated contract analysis, invoice 
 
 **Author:** Walaa Elcott  
 **Program:** UC Berkeley Professional Certificate in Machine Learning and Artificial Intelligence
+
+## How to Run This Project
+
+1. Download or clone this GitHub repository.
+2. Install Python and Jupyter Notebook.
+3. Install the Python libraries required by the notebooks.
+4. Open the `notebooks` folder.
+5. Launch the desired `.ipynb` notebook.
+6. Update dataset paths if necessary.
+7. Run the notebook cells sequentially.
+
+The project uses synthetic datasets located in the `data` folder.
