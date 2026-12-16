@@ -1,0 +1,361 @@
+ClauseID,ContractID,ClauseType,ClauseText
+CL0001,C001,Billing Rate,The agreed billing rate is $130.62 per service unit.
+CL0002,C001,Billing Rate,Oracle shall charge $130.62 for each unit delivered.
+CL0003,C001,Billing Rate,Each billable service unit is priced at $130.62.
+CL0004,C001,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0005,C001,Payment Terms,Payment terms for this agreement are Net 30.
+CL0006,C001,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0007,C001,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0008,C001,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0009,C001,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0010,C001,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0011,C001,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0012,C001,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0013,C001,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0014,C001,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0015,C001,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0016,C001,Billing Limit,Monthly charges must not exceed $63953.79 without written approval.
+CL0017,C001,Billing Limit,Aggregate monthly billing is capped at $63953.79 unless approved in writing.
+CL0018,C001,Billing Limit,Monthly charges must not exceed $63953.79 without written approval.
+CL0019,C002,Billing Rate,The agreed billing rate is $133.77 per service unit.
+CL0020,C002,Billing Rate,Microsoft shall charge $133.77 for each unit delivered.
+CL0021,C002,Billing Rate,Each billable service unit is priced at $133.77.
+CL0022,C002,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0023,C002,Payment Terms,Payment terms for this agreement are Net 30.
+CL0024,C002,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0025,C002,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0026,C002,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0027,C002,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0028,C002,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0029,C002,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0030,C002,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0031,C002,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0032,C002,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0033,C002,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0034,C002,Billing Limit,Monthly charges must not exceed $72813.84 without written approval.
+CL0035,C002,Billing Limit,Aggregate monthly billing is capped at $72813.84 unless approved in writing.
+CL0036,C002,Billing Limit,Monthly charges must not exceed $72813.84 without written approval.
+CL0037,C003,Billing Rate,The agreed billing rate is $111.90 per service unit.
+CL0038,C003,Billing Rate,SAP shall charge $111.90 for each unit delivered.
+CL0039,C003,Billing Rate,Each billable service unit is priced at $111.90.
+CL0040,C003,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0041,C003,Payment Terms,Payment terms for this agreement are Net 30.
+CL0042,C003,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0043,C003,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0044,C003,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0045,C003,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0046,C003,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0047,C003,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0048,C003,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0049,C003,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0050,C003,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0051,C003,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0052,C003,Billing Limit,Monthly charges must not exceed $65214.93 without written approval.
+CL0053,C003,Billing Limit,Aggregate monthly billing is capped at $65214.93 unless approved in writing.
+CL0054,C003,Billing Limit,Monthly charges must not exceed $65214.93 without written approval.
+CL0055,C004,Billing Rate,The agreed billing rate is $142.71 per service unit.
+CL0056,C004,Billing Rate,IBM shall charge $142.71 for each unit delivered.
+CL0057,C004,Billing Rate,Each billable service unit is priced at $142.71.
+CL0058,C004,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0059,C004,Payment Terms,Payment terms for this agreement are Net 30.
+CL0060,C004,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0061,C004,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0062,C004,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0063,C004,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0064,C004,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0065,C004,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0066,C004,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0067,C004,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0068,C004,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0069,C004,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0070,C004,Billing Limit,Monthly charges must not exceed $132958.92 without written approval.
+CL0071,C004,Billing Limit,Aggregate monthly billing is capped at $132958.92 unless approved in writing.
+CL0072,C004,Billing Limit,Monthly charges must not exceed $132958.92 without written approval.
+CL0073,C005,Billing Rate,The agreed billing rate is $95.07 per service unit.
+CL0074,C005,Billing Rate,Salesforce shall charge $95.07 for each unit delivered.
+CL0075,C005,Billing Rate,Each billable service unit is priced at $95.07.
+CL0076,C005,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0077,C005,Payment Terms,Payment terms for this agreement are Net 60.
+CL0078,C005,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0079,C005,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0080,C005,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0081,C005,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0082,C005,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0083,C005,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0084,C005,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0085,C005,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0086,C005,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0087,C005,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0088,C005,Billing Limit,Monthly charges must not exceed $109963.72 without written approval.
+CL0089,C005,Billing Limit,Aggregate monthly billing is capped at $109963.72 unless approved in writing.
+CL0090,C005,Billing Limit,Monthly charges must not exceed $109963.72 without written approval.
+CL0091,C006,Billing Rate,The agreed billing rate is $93.35 per service unit.
+CL0092,C006,Billing Rate,ServiceNow shall charge $93.35 for each unit delivered.
+CL0093,C006,Billing Rate,Each billable service unit is priced at $93.35.
+CL0094,C006,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0095,C006,Payment Terms,Payment terms for this agreement are Net 30.
+CL0096,C006,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0097,C006,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0098,C006,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0099,C006,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0100,C006,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0101,C006,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0102,C006,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0103,C006,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0104,C006,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0105,C006,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0106,C006,Billing Limit,Monthly charges must not exceed $134566.84 without written approval.
+CL0107,C006,Billing Limit,Aggregate monthly billing is capped at $134566.84 unless approved in writing.
+CL0108,C006,Billing Limit,Monthly charges must not exceed $134566.84 without written approval.
+CL0109,C007,Billing Rate,The agreed billing rate is $224.52 per service unit.
+CL0110,C007,Billing Rate,AWS shall charge $224.52 for each unit delivered.
+CL0111,C007,Billing Rate,Each billable service unit is priced at $224.52.
+CL0112,C007,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0113,C007,Payment Terms,Payment terms for this agreement are Net 30.
+CL0114,C007,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0115,C007,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0116,C007,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0117,C007,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0118,C007,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0119,C007,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0120,C007,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0121,C007,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0122,C007,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0123,C007,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0124,C007,Billing Limit,Monthly charges must not exceed $61188.00 without written approval.
+CL0125,C007,Billing Limit,Aggregate monthly billing is capped at $61188.00 unless approved in writing.
+CL0126,C007,Billing Limit,Monthly charges must not exceed $61188.00 without written approval.
+CL0127,C008,Billing Rate,The agreed billing rate is $405.34 per service unit.
+CL0128,C008,Billing Rate,Azure Services shall charge $405.34 for each unit delivered.
+CL0129,C008,Billing Rate,Each billable service unit is priced at $405.34.
+CL0130,C008,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0131,C008,Payment Terms,Payment terms for this agreement are Net 60.
+CL0132,C008,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0133,C008,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0134,C008,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0135,C008,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0136,C008,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0137,C008,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0138,C008,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0139,C008,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0140,C008,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0141,C008,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0142,C008,Billing Limit,Monthly charges must not exceed $68660.18 without written approval.
+CL0143,C008,Billing Limit,Aggregate monthly billing is capped at $68660.18 unless approved in writing.
+CL0144,C008,Billing Limit,Monthly charges must not exceed $68660.18 without written approval.
+CL0145,C009,Billing Rate,The agreed billing rate is $252.43 per service unit.
+CL0146,C009,Billing Rate,Accenture shall charge $252.43 for each unit delivered.
+CL0147,C009,Billing Rate,Each billable service unit is priced at $252.43.
+CL0148,C009,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0149,C009,Payment Terms,Payment terms for this agreement are Net 60.
+CL0150,C009,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0151,C009,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0152,C009,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0153,C009,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0154,C009,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0155,C009,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0156,C009,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0157,C009,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0158,C009,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0159,C009,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0160,C009,Billing Limit,Monthly charges must not exceed $64835.86 without written approval.
+CL0161,C009,Billing Limit,Aggregate monthly billing is capped at $64835.86 unless approved in writing.
+CL0162,C009,Billing Limit,Monthly charges must not exceed $64835.86 without written approval.
+CL0163,C010,Billing Rate,The agreed billing rate is $247.70 per service unit.
+CL0164,C010,Billing Rate,Deloitte shall charge $247.70 for each unit delivered.
+CL0165,C010,Billing Rate,Each billable service unit is priced at $247.70.
+CL0166,C010,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0167,C010,Payment Terms,Payment terms for this agreement are Net 30.
+CL0168,C010,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0169,C010,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0170,C010,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0171,C010,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0172,C010,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0173,C010,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0174,C010,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0175,C010,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0176,C010,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0177,C010,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0178,C010,Billing Limit,Monthly charges must not exceed $79316.02 without written approval.
+CL0179,C010,Billing Limit,Aggregate monthly billing is capped at $79316.02 unless approved in writing.
+CL0180,C010,Billing Limit,Monthly charges must not exceed $79316.02 without written approval.
+CL0181,C011,Billing Rate,The agreed billing rate is $75.54 per service unit.
+CL0182,C011,Billing Rate,Verizon shall charge $75.54 for each unit delivered.
+CL0183,C011,Billing Rate,Each billable service unit is priced at $75.54.
+CL0184,C011,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0185,C011,Payment Terms,Payment terms for this agreement are Net 30.
+CL0186,C011,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0187,C011,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0188,C011,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0189,C011,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0190,C011,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0191,C011,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0192,C011,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0193,C011,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0194,C011,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0195,C011,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0196,C011,Billing Limit,Monthly charges must not exceed $130842.15 without written approval.
+CL0197,C011,Billing Limit,Aggregate monthly billing is capped at $130842.15 unless approved in writing.
+CL0198,C011,Billing Limit,Monthly charges must not exceed $130842.15 without written approval.
+CL0199,C012,Billing Rate,The agreed billing rate is $68.63 per service unit.
+CL0200,C012,Billing Rate,AT&T shall charge $68.63 for each unit delivered.
+CL0201,C012,Billing Rate,Each billable service unit is priced at $68.63.
+CL0202,C012,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0203,C012,Payment Terms,Payment terms for this agreement are Net 60.
+CL0204,C012,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0205,C012,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0206,C012,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0207,C012,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0208,C012,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0209,C012,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0210,C012,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0211,C012,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0212,C012,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0213,C012,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0214,C012,Billing Limit,Monthly charges must not exceed $58455.64 without written approval.
+CL0215,C012,Billing Limit,Aggregate monthly billing is capped at $58455.64 unless approved in writing.
+CL0216,C012,Billing Limit,Monthly charges must not exceed $58455.64 without written approval.
+CL0217,C013,Billing Rate,The agreed billing rate is $75.50 per service unit.
+CL0218,C013,Billing Rate,Cisco shall charge $75.50 for each unit delivered.
+CL0219,C013,Billing Rate,Each billable service unit is priced at $75.50.
+CL0220,C013,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0221,C013,Payment Terms,Payment terms for this agreement are Net 30.
+CL0222,C013,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0223,C013,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0224,C013,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0225,C013,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0226,C013,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0227,C013,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0228,C013,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0229,C013,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0230,C013,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0231,C013,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0232,C013,Billing Limit,Monthly charges must not exceed $82418.14 without written approval.
+CL0233,C013,Billing Limit,Aggregate monthly billing is capped at $82418.14 unless approved in writing.
+CL0234,C013,Billing Limit,Monthly charges must not exceed $82418.14 without written approval.
+CL0235,C014,Billing Rate,The agreed billing rate is $115.27 per service unit.
+CL0236,C014,Billing Rate,Workday shall charge $115.27 for each unit delivered.
+CL0237,C014,Billing Rate,Each billable service unit is priced at $115.27.
+CL0238,C014,Payment Terms,Invoices are payable within 45 calendar days of receipt.
+CL0239,C014,Payment Terms,Payment terms for this agreement are Net 45.
+CL0240,C014,Payment Terms,The customer shall remit payment no later than 45 days after invoice receipt.
+CL0241,C014,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0242,C014,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0243,C014,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0244,C014,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0245,C014,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0246,C014,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0247,C014,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0248,C014,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0249,C014,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0250,C014,Billing Limit,Monthly charges must not exceed $76595.98 without written approval.
+CL0251,C014,Billing Limit,Aggregate monthly billing is capped at $76595.98 unless approved in writing.
+CL0252,C014,Billing Limit,Monthly charges must not exceed $76595.98 without written approval.
+CL0253,C015,Billing Rate,The agreed billing rate is $136.86 per service unit.
+CL0254,C015,Billing Rate,Adobe shall charge $136.86 for each unit delivered.
+CL0255,C015,Billing Rate,Each billable service unit is priced at $136.86.
+CL0256,C015,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0257,C015,Payment Terms,Payment terms for this agreement are Net 30.
+CL0258,C015,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0259,C015,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0260,C015,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0261,C015,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0262,C015,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0263,C015,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0264,C015,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0265,C015,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0266,C015,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0267,C015,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0268,C015,Billing Limit,Monthly charges must not exceed $111931.38 without written approval.
+CL0269,C015,Billing Limit,Aggregate monthly billing is capped at $111931.38 unless approved in writing.
+CL0270,C015,Billing Limit,Monthly charges must not exceed $111931.38 without written approval.
+CL0271,C016,Billing Rate,The agreed billing rate is $302.13 per service unit.
+CL0272,C016,Billing Rate,Snowflake shall charge $302.13 for each unit delivered.
+CL0273,C016,Billing Rate,Each billable service unit is priced at $302.13.
+CL0274,C016,Payment Terms,Invoices are payable within 30 calendar days of receipt.
+CL0275,C016,Payment Terms,Payment terms for this agreement are Net 30.
+CL0276,C016,Payment Terms,The customer shall remit payment no later than 30 days after invoice receipt.
+CL0277,C016,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0278,C016,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0279,C016,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0280,C016,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0281,C016,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0282,C016,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0283,C016,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0284,C016,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0285,C016,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0286,C016,Billing Limit,Monthly charges must not exceed $51972.10 without written approval.
+CL0287,C016,Billing Limit,Aggregate monthly billing is capped at $51972.10 unless approved in writing.
+CL0288,C016,Billing Limit,Monthly charges must not exceed $51972.10 without written approval.
+CL0289,C017,Billing Rate,The agreed billing rate is $359.55 per service unit.
+CL0290,C017,Billing Rate,Databricks shall charge $359.55 for each unit delivered.
+CL0291,C017,Billing Rate,Each billable service unit is priced at $359.55.
+CL0292,C017,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0293,C017,Payment Terms,Payment terms for this agreement are Net 60.
+CL0294,C017,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0295,C017,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0296,C017,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0297,C017,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0298,C017,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0299,C017,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0300,C017,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0301,C017,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0302,C017,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0303,C017,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0304,C017,Billing Limit,Monthly charges must not exceed $82313.89 without written approval.
+CL0305,C017,Billing Limit,Aggregate monthly billing is capped at $82313.89 unless approved in writing.
+CL0306,C017,Billing Limit,Monthly charges must not exceed $82313.89 without written approval.
+CL0307,C018,Billing Rate,The agreed billing rate is $84.30 per service unit.
+CL0308,C018,Billing Rate,Zoom shall charge $84.30 for each unit delivered.
+CL0309,C018,Billing Rate,Each billable service unit is priced at $84.30.
+CL0310,C018,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0311,C018,Payment Terms,Payment terms for this agreement are Net 60.
+CL0312,C018,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0313,C018,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0314,C018,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0315,C018,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0316,C018,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0317,C018,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0318,C018,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0319,C018,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0320,C018,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0321,C018,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0322,C018,Billing Limit,Monthly charges must not exceed $78952.88 without written approval.
+CL0323,C018,Billing Limit,Aggregate monthly billing is capped at $78952.88 unless approved in writing.
+CL0324,C018,Billing Limit,Monthly charges must not exceed $78952.88 without written approval.
+CL0325,C019,Billing Rate,The agreed billing rate is $140.20 per service unit.
+CL0326,C019,Billing Rate,Okta shall charge $140.20 for each unit delivered.
+CL0327,C019,Billing Rate,Each billable service unit is priced at $140.20.
+CL0328,C019,Payment Terms,Invoices are payable within 45 calendar days of receipt.
+CL0329,C019,Payment Terms,Payment terms for this agreement are Net 45.
+CL0330,C019,Payment Terms,The customer shall remit payment no later than 45 days after invoice receipt.
+CL0331,C019,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0332,C019,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0333,C019,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0334,C019,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0335,C019,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0336,C019,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0337,C019,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0338,C019,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0339,C019,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0340,C019,Billing Limit,Monthly charges must not exceed $63029.30 without written approval.
+CL0341,C019,Billing Limit,Aggregate monthly billing is capped at $63029.30 unless approved in writing.
+CL0342,C019,Billing Limit,Monthly charges must not exceed $63029.30 without written approval.
+CL0343,C020,Billing Rate,The agreed billing rate is $133.66 per service unit.
+CL0344,C020,Billing Rate,Palo Alto Networks shall charge $133.66 for each unit delivered.
+CL0345,C020,Billing Rate,Each billable service unit is priced at $133.66.
+CL0346,C020,Payment Terms,Invoices are payable within 60 calendar days of receipt.
+CL0347,C020,Payment Terms,Payment terms for this agreement are Net 60.
+CL0348,C020,Payment Terms,The customer shall remit payment no later than 60 days after invoice receipt.
+CL0349,C020,Penalty Clause,Late payments may incur a 2 percent monthly penalty.
+CL0350,C020,Penalty Clause,Past-due balances are subject to a monthly finance charge of 2 percent.
+CL0351,C020,Penalty Clause,A 2 percent monthly late fee may apply to unpaid balances.
+CL0352,C020,SLA Clause,The vendor must maintain 99.9 percent service availability.
+CL0353,C020,SLA Clause,Service uptime shall be at least 99.9 percent each month.
+CL0354,C020,SLA Clause,The supplier commits to monthly availability of 99.9 percent.
+CL0355,C020,Renewal Clause,This agreement renews annually unless either party gives notice.
+CL0356,C020,Renewal Clause,The contract automatically renews for a further one-year term.
+CL0357,C020,Renewal Clause,Either party may decline annual renewal by written notice.
+CL0358,C020,Billing Limit,Monthly charges must not exceed $78372.55 without written approval.
+CL0359,C020,Billing Limit,Aggregate monthly billing is capped at $78372.55 unless approved in writing.
+CL0360,C020,Billing Limit,Monthly charges must not exceed $78372.55 without written approval.

@@ -1,0 +1,21 @@
+VendorID,VendorName,VendorCategory,VendorRiskLevel,VendorRegion,RelationshipStartDate
+V001,Oracle,Software,Medium,North America,2024-01-01
+V002,Microsoft,Software,Low,Europe,2024-01-01
+V003,SAP,Software,Low,Asia Pacific,2024-01-01
+V004,IBM,Support,High,Europe,2024-01-01
+V005,Salesforce,Software,Low,North America,2024-01-01
+V006,ServiceNow,Support,Low,Asia Pacific,2024-01-01
+V007,AWS,Cloud,Medium,Europe,2024-01-01
+V008,Azure Services,Cloud,Low,North America,2024-01-01
+V009,Accenture,Consulting,Low,Asia Pacific,2024-01-01
+V010,Deloitte,Consulting,Low,North America,2024-01-01
+V011,Verizon,Telecom,Medium,North America,2024-01-01
+V012,AT&T,Telecom,Low,Asia Pacific,2024-01-01
+V013,Cisco,Support,Medium,Asia Pacific,2024-01-01
+V014,Workday,Software,Low,Asia Pacific,2024-01-01
+V015,Adobe,Software,Low,Asia Pacific,2024-01-01
+V016,Snowflake,Cloud,Medium,North America,2024-01-01
+V017,Databricks,Cloud,Medium,Asia Pacific,2024-01-01
+V018,Zoom,Telecom,Medium,Asia Pacific,2024-01-01
+V019,Okta,Software,Low,Asia Pacific,2024-01-01
+V020,Palo Alto Networks,Support,Low,North America,2024-01-01
