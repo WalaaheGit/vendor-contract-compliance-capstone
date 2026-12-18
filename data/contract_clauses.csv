@@ -14,9 +14,9 @@ CL0012,C001,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0013,C001,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0014,C001,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0015,C001,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0016,C001,Billing Limit,Monthly charges must not exceed $63953.79 without written approval.
-CL0017,C001,Billing Limit,Aggregate monthly billing is capped at $63953.79 unless approved in writing.
-CL0018,C001,Billing Limit,Monthly charges must not exceed $63953.79 without written approval.
+CL0016,C001,Billing Limit,Monthly charges must not exceed $137000.00 without written approval.
+CL0017,C001,Billing Limit,Aggregate monthly billing is capped at $137000.00 unless approved in writing.
+CL0018,C001,Billing Limit,Monthly charges must not exceed $137000.00 without written approval.
 CL0019,C002,Billing Rate,The agreed billing rate is $133.77 per service unit.
 CL0020,C002,Billing Rate,Microsoft shall charge $133.77 for each unit delivered.
 CL0021,C002,Billing Rate,Each billable service unit is priced at $133.77.
@@ -32,9 +32,9 @@ CL0030,C002,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0031,C002,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0032,C002,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0033,C002,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0034,C002,Billing Limit,Monthly charges must not exceed $72813.84 without written approval.
-CL0035,C002,Billing Limit,Aggregate monthly billing is capped at $72813.84 unless approved in writing.
-CL0036,C002,Billing Limit,Monthly charges must not exceed $72813.84 without written approval.
+CL0034,C002,Billing Limit,Monthly charges must not exceed $144000.00 without written approval.
+CL0035,C002,Billing Limit,Aggregate monthly billing is capped at $144000.00 unless approved in writing.
+CL0036,C002,Billing Limit,Monthly charges must not exceed $144000.00 without written approval.
 CL0037,C003,Billing Rate,The agreed billing rate is $111.90 per service unit.
 CL0038,C003,Billing Rate,SAP shall charge $111.90 for each unit delivered.
 CL0039,C003,Billing Rate,Each billable service unit is priced at $111.90.
@@ -50,9 +50,9 @@ CL0048,C003,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0049,C003,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0050,C003,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0051,C003,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0052,C003,Billing Limit,Monthly charges must not exceed $65214.93 without written approval.
-CL0053,C003,Billing Limit,Aggregate monthly billing is capped at $65214.93 unless approved in writing.
-CL0054,C003,Billing Limit,Monthly charges must not exceed $65214.93 without written approval.
+CL0052,C003,Billing Limit,Monthly charges must not exceed $106000.00 without written approval.
+CL0053,C003,Billing Limit,Aggregate monthly billing is capped at $106000.00 unless approved in writing.
+CL0054,C003,Billing Limit,Monthly charges must not exceed $106000.00 without written approval.
 CL0055,C004,Billing Rate,The agreed billing rate is $142.71 per service unit.
 CL0056,C004,Billing Rate,IBM shall charge $142.71 for each unit delivered.
 CL0057,C004,Billing Rate,Each billable service unit is priced at $142.71.
@@ -68,9 +68,9 @@ CL0066,C004,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0067,C004,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0068,C004,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0069,C004,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0070,C004,Billing Limit,Monthly charges must not exceed $132958.92 without written approval.
-CL0071,C004,Billing Limit,Aggregate monthly billing is capped at $132958.92 unless approved in writing.
-CL0072,C004,Billing Limit,Monthly charges must not exceed $132958.92 without written approval.
+CL0070,C004,Billing Limit,Monthly charges must not exceed $141000.00 without written approval.
+CL0071,C004,Billing Limit,Aggregate monthly billing is capped at $141000.00 unless approved in writing.
+CL0072,C004,Billing Limit,Monthly charges must not exceed $141000.00 without written approval.
 CL0073,C005,Billing Rate,The agreed billing rate is $95.07 per service unit.
 CL0074,C005,Billing Rate,Salesforce shall charge $95.07 for each unit delivered.
 CL0075,C005,Billing Rate,Each billable service unit is priced at $95.07.
@@ -86,9 +86,9 @@ CL0084,C005,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0085,C005,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0086,C005,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0087,C005,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0088,C005,Billing Limit,Monthly charges must not exceed $109963.72 without written approval.
-CL0089,C005,Billing Limit,Aggregate monthly billing is capped at $109963.72 unless approved in writing.
-CL0090,C005,Billing Limit,Monthly charges must not exceed $109963.72 without written approval.
+CL0088,C005,Billing Limit,Monthly charges must not exceed $96000.00 without written approval.
+CL0089,C005,Billing Limit,Aggregate monthly billing is capped at $96000.00 unless approved in writing.
+CL0090,C005,Billing Limit,Monthly charges must not exceed $96000.00 without written approval.
 CL0091,C006,Billing Rate,The agreed billing rate is $93.35 per service unit.
 CL0092,C006,Billing Rate,ServiceNow shall charge $93.35 for each unit delivered.
 CL0093,C006,Billing Rate,Each billable service unit is priced at $93.35.
@@ -104,9 +104,9 @@ CL0102,C006,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0103,C006,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0104,C006,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0105,C006,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0106,C006,Billing Limit,Monthly charges must not exceed $134566.84 without written approval.
-CL0107,C006,Billing Limit,Aggregate monthly billing is capped at $134566.84 unless approved in writing.
-CL0108,C006,Billing Limit,Monthly charges must not exceed $134566.84 without written approval.
+CL0106,C006,Billing Limit,Monthly charges must not exceed $100000.00 without written approval.
+CL0107,C006,Billing Limit,Aggregate monthly billing is capped at $100000.00 unless approved in writing.
+CL0108,C006,Billing Limit,Monthly charges must not exceed $100000.00 without written approval.
 CL0109,C007,Billing Rate,The agreed billing rate is $224.52 per service unit.
 CL0110,C007,Billing Rate,AWS shall charge $224.52 for each unit delivered.
 CL0111,C007,Billing Rate,Each billable service unit is priced at $224.52.
@@ -122,9 +122,9 @@ CL0120,C007,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0121,C007,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0122,C007,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0123,C007,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0124,C007,Billing Limit,Monthly charges must not exceed $61188.00 without written approval.
-CL0125,C007,Billing Limit,Aggregate monthly billing is capped at $61188.00 unless approved in writing.
-CL0126,C007,Billing Limit,Monthly charges must not exceed $61188.00 without written approval.
+CL0124,C007,Billing Limit,Monthly charges must not exceed $244000.00 without written approval.
+CL0125,C007,Billing Limit,Aggregate monthly billing is capped at $244000.00 unless approved in writing.
+CL0126,C007,Billing Limit,Monthly charges must not exceed $244000.00 without written approval.
 CL0127,C008,Billing Rate,The agreed billing rate is $405.34 per service unit.
 CL0128,C008,Billing Rate,Azure Services shall charge $405.34 for each unit delivered.
 CL0129,C008,Billing Rate,Each billable service unit is priced at $405.34.
@@ -140,9 +140,9 @@ CL0138,C008,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0139,C008,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0140,C008,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0141,C008,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0142,C008,Billing Limit,Monthly charges must not exceed $68660.18 without written approval.
-CL0143,C008,Billing Limit,Aggregate monthly billing is capped at $68660.18 unless approved in writing.
-CL0144,C008,Billing Limit,Monthly charges must not exceed $68660.18 without written approval.
+CL0142,C008,Billing Limit,Monthly charges must not exceed $456000.00 without written approval.
+CL0143,C008,Billing Limit,Aggregate monthly billing is capped at $456000.00 unless approved in writing.
+CL0144,C008,Billing Limit,Monthly charges must not exceed $456000.00 without written approval.
 CL0145,C009,Billing Rate,The agreed billing rate is $252.43 per service unit.
 CL0146,C009,Billing Rate,Accenture shall charge $252.43 for each unit delivered.
 CL0147,C009,Billing Rate,Each billable service unit is priced at $252.43.
@@ -158,9 +158,9 @@ CL0156,C009,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0157,C009,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0158,C009,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0159,C009,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0160,C009,Billing Limit,Monthly charges must not exceed $64835.86 without written approval.
-CL0161,C009,Billing Limit,Aggregate monthly billing is capped at $64835.86 unless approved in writing.
-CL0162,C009,Billing Limit,Monthly charges must not exceed $64835.86 without written approval.
+CL0160,C009,Billing Limit,Monthly charges must not exceed $267000.00 without written approval.
+CL0161,C009,Billing Limit,Aggregate monthly billing is capped at $267000.00 unless approved in writing.
+CL0162,C009,Billing Limit,Monthly charges must not exceed $267000.00 without written approval.
 CL0163,C010,Billing Rate,The agreed billing rate is $247.70 per service unit.
 CL0164,C010,Billing Rate,Deloitte shall charge $247.70 for each unit delivered.
 CL0165,C010,Billing Rate,Each billable service unit is priced at $247.70.
@@ -176,9 +176,9 @@ CL0174,C010,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0175,C010,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0176,C010,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0177,C010,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0178,C010,Billing Limit,Monthly charges must not exceed $79316.02 without written approval.
-CL0179,C010,Billing Limit,Aggregate monthly billing is capped at $79316.02 unless approved in writing.
-CL0180,C010,Billing Limit,Monthly charges must not exceed $79316.02 without written approval.
+CL0178,C010,Billing Limit,Monthly charges must not exceed $250000.00 without written approval.
+CL0179,C010,Billing Limit,Aggregate monthly billing is capped at $250000.00 unless approved in writing.
+CL0180,C010,Billing Limit,Monthly charges must not exceed $250000.00 without written approval.
 CL0181,C011,Billing Rate,The agreed billing rate is $75.54 per service unit.
 CL0182,C011,Billing Rate,Verizon shall charge $75.54 for each unit delivered.
 CL0183,C011,Billing Rate,Each billable service unit is priced at $75.54.
@@ -194,9 +194,9 @@ CL0192,C011,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0193,C011,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0194,C011,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0195,C011,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0196,C011,Billing Limit,Monthly charges must not exceed $130842.15 without written approval.
-CL0197,C011,Billing Limit,Aggregate monthly billing is capped at $130842.15 unless approved in writing.
-CL0198,C011,Billing Limit,Monthly charges must not exceed $130842.15 without written approval.
+CL0196,C011,Billing Limit,Monthly charges must not exceed $84000.00 without written approval.
+CL0197,C011,Billing Limit,Aggregate monthly billing is capped at $84000.00 unless approved in writing.
+CL0198,C011,Billing Limit,Monthly charges must not exceed $84000.00 without written approval.
 CL0199,C012,Billing Rate,The agreed billing rate is $68.63 per service unit.
 CL0200,C012,Billing Rate,AT&T shall charge $68.63 for each unit delivered.
 CL0201,C012,Billing Rate,Each billable service unit is priced at $68.63.
@@ -212,9 +212,9 @@ CL0210,C012,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0211,C012,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0212,C012,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0213,C012,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0214,C012,Billing Limit,Monthly charges must not exceed $58455.64 without written approval.
-CL0215,C012,Billing Limit,Aggregate monthly billing is capped at $58455.64 unless approved in writing.
-CL0216,C012,Billing Limit,Monthly charges must not exceed $58455.64 without written approval.
+CL0214,C012,Billing Limit,Monthly charges must not exceed $72000.00 without written approval.
+CL0215,C012,Billing Limit,Aggregate monthly billing is capped at $72000.00 unless approved in writing.
+CL0216,C012,Billing Limit,Monthly charges must not exceed $72000.00 without written approval.
 CL0217,C013,Billing Rate,The agreed billing rate is $75.50 per service unit.
 CL0218,C013,Billing Rate,Cisco shall charge $75.50 for each unit delivered.
 CL0219,C013,Billing Rate,Each billable service unit is priced at $75.50.
@@ -230,9 +230,9 @@ CL0228,C013,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0229,C013,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0230,C013,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0231,C013,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0232,C013,Billing Limit,Monthly charges must not exceed $82418.14 without written approval.
-CL0233,C013,Billing Limit,Aggregate monthly billing is capped at $82418.14 unless approved in writing.
-CL0234,C013,Billing Limit,Monthly charges must not exceed $82418.14 without written approval.
+CL0232,C013,Billing Limit,Monthly charges must not exceed $74000.00 without written approval.
+CL0233,C013,Billing Limit,Aggregate monthly billing is capped at $74000.00 unless approved in writing.
+CL0234,C013,Billing Limit,Monthly charges must not exceed $74000.00 without written approval.
 CL0235,C014,Billing Rate,The agreed billing rate is $115.27 per service unit.
 CL0236,C014,Billing Rate,Workday shall charge $115.27 for each unit delivered.
 CL0237,C014,Billing Rate,Each billable service unit is priced at $115.27.
@@ -248,9 +248,9 @@ CL0246,C014,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0247,C014,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0248,C014,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0249,C014,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0250,C014,Billing Limit,Monthly charges must not exceed $76595.98 without written approval.
-CL0251,C014,Billing Limit,Aggregate monthly billing is capped at $76595.98 unless approved in writing.
-CL0252,C014,Billing Limit,Monthly charges must not exceed $76595.98 without written approval.
+CL0250,C014,Billing Limit,Monthly charges must not exceed $126000.00 without written approval.
+CL0251,C014,Billing Limit,Aggregate monthly billing is capped at $126000.00 unless approved in writing.
+CL0252,C014,Billing Limit,Monthly charges must not exceed $126000.00 without written approval.
 CL0253,C015,Billing Rate,The agreed billing rate is $136.86 per service unit.
 CL0254,C015,Billing Rate,Adobe shall charge $136.86 for each unit delivered.
 CL0255,C015,Billing Rate,Each billable service unit is priced at $136.86.
@@ -266,9 +266,9 @@ CL0264,C015,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0265,C015,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0266,C015,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0267,C015,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0268,C015,Billing Limit,Monthly charges must not exceed $111931.38 without written approval.
-CL0269,C015,Billing Limit,Aggregate monthly billing is capped at $111931.38 unless approved in writing.
-CL0270,C015,Billing Limit,Monthly charges must not exceed $111931.38 without written approval.
+CL0268,C015,Billing Limit,Monthly charges must not exceed $144000.00 without written approval.
+CL0269,C015,Billing Limit,Aggregate monthly billing is capped at $144000.00 unless approved in writing.
+CL0270,C015,Billing Limit,Monthly charges must not exceed $144000.00 without written approval.
 CL0271,C016,Billing Rate,The agreed billing rate is $302.13 per service unit.
 CL0272,C016,Billing Rate,Snowflake shall charge $302.13 for each unit delivered.
 CL0273,C016,Billing Rate,Each billable service unit is priced at $302.13.
@@ -284,9 +284,9 @@ CL0282,C016,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0283,C016,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0284,C016,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0285,C016,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0286,C016,Billing Limit,Monthly charges must not exceed $51972.10 without written approval.
-CL0287,C016,Billing Limit,Aggregate monthly billing is capped at $51972.10 unless approved in writing.
-CL0288,C016,Billing Limit,Monthly charges must not exceed $51972.10 without written approval.
+CL0286,C016,Billing Limit,Monthly charges must not exceed $346000.00 without written approval.
+CL0287,C016,Billing Limit,Aggregate monthly billing is capped at $346000.00 unless approved in writing.
+CL0288,C016,Billing Limit,Monthly charges must not exceed $346000.00 without written approval.
 CL0289,C017,Billing Rate,The agreed billing rate is $359.55 per service unit.
 CL0290,C017,Billing Rate,Databricks shall charge $359.55 for each unit delivered.
 CL0291,C017,Billing Rate,Each billable service unit is priced at $359.55.
@@ -302,9 +302,9 @@ CL0300,C017,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0301,C017,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0302,C017,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0303,C017,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0304,C017,Billing Limit,Monthly charges must not exceed $82313.89 without written approval.
-CL0305,C017,Billing Limit,Aggregate monthly billing is capped at $82313.89 unless approved in writing.
-CL0306,C017,Billing Limit,Monthly charges must not exceed $82313.89 without written approval.
+CL0304,C017,Billing Limit,Monthly charges must not exceed $385000.00 without written approval.
+CL0305,C017,Billing Limit,Aggregate monthly billing is capped at $385000.00 unless approved in writing.
+CL0306,C017,Billing Limit,Monthly charges must not exceed $385000.00 without written approval.
 CL0307,C018,Billing Rate,The agreed billing rate is $84.30 per service unit.
 CL0308,C018,Billing Rate,Zoom shall charge $84.30 for each unit delivered.
 CL0309,C018,Billing Rate,Each billable service unit is priced at $84.30.
@@ -320,9 +320,9 @@ CL0318,C018,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0319,C018,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0320,C018,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0321,C018,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0322,C018,Billing Limit,Monthly charges must not exceed $78952.88 without written approval.
-CL0323,C018,Billing Limit,Aggregate monthly billing is capped at $78952.88 unless approved in writing.
-CL0324,C018,Billing Limit,Monthly charges must not exceed $78952.88 without written approval.
+CL0322,C018,Billing Limit,Monthly charges must not exceed $94000.00 without written approval.
+CL0323,C018,Billing Limit,Aggregate monthly billing is capped at $94000.00 unless approved in writing.
+CL0324,C018,Billing Limit,Monthly charges must not exceed $94000.00 without written approval.
 CL0325,C019,Billing Rate,The agreed billing rate is $140.20 per service unit.
 CL0326,C019,Billing Rate,Okta shall charge $140.20 for each unit delivered.
 CL0327,C019,Billing Rate,Each billable service unit is priced at $140.20.
@@ -338,9 +338,9 @@ CL0336,C019,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0337,C019,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0338,C019,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0339,C019,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0340,C019,Billing Limit,Monthly charges must not exceed $63029.30 without written approval.
-CL0341,C019,Billing Limit,Aggregate monthly billing is capped at $63029.30 unless approved in writing.
-CL0342,C019,Billing Limit,Monthly charges must not exceed $63029.30 without written approval.
+CL0340,C019,Billing Limit,Monthly charges must not exceed $153000.00 without written approval.
+CL0341,C019,Billing Limit,Aggregate monthly billing is capped at $153000.00 unless approved in writing.
+CL0342,C019,Billing Limit,Monthly charges must not exceed $153000.00 without written approval.
 CL0343,C020,Billing Rate,The agreed billing rate is $133.66 per service unit.
 CL0344,C020,Billing Rate,Palo Alto Networks shall charge $133.66 for each unit delivered.
 CL0345,C020,Billing Rate,Each billable service unit is priced at $133.66.
@@ -356,6 +356,6 @@ CL0354,C020,SLA Clause,The supplier commits to monthly availability of 99.9 perc
 CL0355,C020,Renewal Clause,This agreement renews annually unless either party gives notice.
 CL0356,C020,Renewal Clause,The contract automatically renews for a further one-year term.
 CL0357,C020,Renewal Clause,Either party may decline annual renewal by written notice.
-CL0358,C020,Billing Limit,Monthly charges must not exceed $78372.55 without written approval.
-CL0359,C020,Billing Limit,Aggregate monthly billing is capped at $78372.55 unless approved in writing.
-CL0360,C020,Billing Limit,Monthly charges must not exceed $78372.55 without written approval.
+CL0358,C020,Billing Limit,Monthly charges must not exceed $142000.00 without written approval.
+CL0359,C020,Billing Limit,Aggregate monthly billing is capped at $142000.00 unless approved in writing.
+CL0360,C020,Billing Limit,Monthly charges must not exceed $142000.00 without written approval.

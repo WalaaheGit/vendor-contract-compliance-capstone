@@ -1,169 +1,93 @@
-# Vendor Contract Compliance Analysis Using Machine Learning and NLP
+# Vendor Contract Compliance: Detecting Billing Discrepancies with ML, NLP, and Rule-Based Auditing
 
-### UC Berkeley Professional Certificate in Machine Learning and Artificial Intelligence
+**UC Berkeley Professional Certificate in Machine Learning and AI: Capstone Project**
 
-**Author:** Walaa Elcott  
-**Project:** Vendor Contract Compliance Capstone  
-**Technologies:** Python, Pandas, Scikit-learn, NLP, Jupyter Notebook, Machine Learning
+**Author:** Walaa Elcott | **Final report:** [reports/Capstone_Report.docx](reports/Capstone_Report.docx)
 
-## 1. Project Overview
+> **Disclaimer: all data in this project is synthetic.** Vendor names such as Microsoft/Azure, Oracle, Deloitte, and AWS are used only as realistic labels. All invoices, contracts, billing discrepancies, "overbilling exposure" amounts, and compliance results were randomly generated for this academic project. They do not describe, and must not be read as claims about, any real company's billing practices or contracts.
 
-Vendor contract compliance is an important component of financial management, procurement, and operational risk management.
+## Executive summary
 
-Organizations manage numerous vendor contracts containing pricing agreements, payment terms, service-level requirements, and compliance obligations.
+Organizations pay thousands of vendor invoices against negotiated contracts. Overbilling, duplicate invoices, and charges above agreed monthly caps are often caught late, if at all. This project builds an end-to-end audit workflow on synthetic data covering 20 vendors, 20 contracts, 8,683 invoices (2024–2026), and 360 contract clauses. It combines:
 
-Manual contract reviews and invoice validation can be time-consuming and may result in missed discrepancies.
+- **Exploratory analysis** of billing deviations, seasonality, and financial exposure
+- **Classification and regression** models benchmarked against a transparent contract-rate rule
+- **Time-series forecasting** of monthly spend with a historically calibrated anomaly alert
+- **NLP clause classification** (TF-IDF) and regex term extraction from contract text
+- An **integrated compliance audit** that extracts contract terms from text, reconciles them to the contract master, and flags invoices for review
 
-This capstone explores how machine learning, natural language processing (NLP), and data analytics can support automated vendor contract compliance analysis.
+**Key finding:** When the contract rate and units are known, an explicit rule (`units × rate`, ±5% tolerance) detects rate discrepancies exactly. ML adds value for *routing* contract text (clause classification) and *forecasting* spend, not for replacing deterministic contract checks.
 
-## 2. Business Problem
+## Research question
 
-Organizations need efficient methods to identify potential discrepancies between contractual obligations and vendor invoices.
+Can machine learning and NLP help identify vendor invoices that deviate from contractual terms? Which parts of the problem are better solved by explicit business rules?
 
-The project investigates how data science techniques can help:
+## Data
 
-- Identify potential contract compliance violations.
-- Detect invoice pricing discrepancies.
-- Analyze vendor payment behavior.
-- Classify contractual clauses using NLP.
-- Forecast compliance-related trends.
-- Support proactive vendor risk management.
+All data are **synthetic** and stored in [`data/`](data/):
 
-## 3. Project Objectives
+| File | Rows | Description |
+|---|---|---|
+| `vendors.csv` | 20 | Vendor name, category, risk level, region |
+| `contracts.csv` | 20 | Contract rate, payment terms (Net 30/45/60), monthly billing cap, per-service-order billing, dates |
+| `invoices.csv` | 8,683 | Units, invoice/expected amounts, payment dates, compliance label, injected spikes, duplicate references |
+| `contract_clauses.csv` | 360 | Clause text labelled into 6 types (Billing Rate, Billing Limit, Payment Terms, Penalty, Renewal, SLA) |
 
-The primary objectives are to:
+Compliance labels: 68.6% Compliant, 21.7% Overbilled, 9.7% Underbilled (±5% of `units × rate`). About 12 invoices are issued per contract per month against an aggregate monthly cap. 8% of invoices are paid after their Net terms.
 
-1. Analyze vendor contract and invoice data.
-2. Identify patterns associated with compliance violations.
-3. Develop classification models for compliance prediction.
-4. Explore regression techniques for financial analysis.
-5. Analyze historical trends using time-series methods.
-6. Apply NLP to contract clause classification.
-7. Integrate extracted contract information with invoice compliance analysis.
+## Project structure
 
-## 4. Dataset Description
+```text
+├── README.md
+├── requirements.txt
+├── data/          # four synthetic input CSVs
+├── notebooks/     # six analysis notebooks, run in order
+├── outputs/       # audit reports exported by notebook 06
+└── reports/       # final capstone report (Word)
+```
 
-The project uses synthetic datasets designed to represent realistic vendor contract management scenarios.
+## Notebooks
 
-The datasets cover information such as:
+Install dependencies with `pip install -r requirements.txt`. Then open each notebook from the `notebooks/` folder and run **Kernel → Restart & Run All**. Each notebook locates `data/` automatically.
 
-- Vendor profiles
-- Contract terms
-- Invoice transactions
-- Payment records
-- Compliance indicators
+| Notebook | Focus | Main result (2026 holdout unless stated) |
+|---|---|---|
+| [01 – Exploratory Data Analysis](notebooks/01_exploratory_data_analysis.ipynb) | Data quality, joins, class balance, exposure, seasonality, leakage, monthly caps | $4.25M gross overbilling and $1.48M gross underbilling exposure; Q4 volume ≈ 1.22× other months; 43 duplicate invoices; 64 of 720 contract-months over cap |
+| [02 – Classification](notebooks/02_classification_models.ipynb) | Logistic Regression, Decision Tree, Random Forest vs. majority and contract-rule baselines | Contract rule: macro F1 = 1.00. Best ML (Random Forest): accuracy 0.75, macro F1 0.45. Pre-invoice risk models = majority baseline |
+| [03 – Regression](notebooks/03_regression_analysis.ipynb) | Predicting invoice amount with Linear, Ridge, Random Forest | Contract baseline MAE $730; best ML (Linear + `units × rate` feature) MAE $833, R² 0.966 |
+| [04 – Time Series](notebooks/04_time_series_analysis.ipynb) | Decomposition, ACF, naive / seasonal-naive / Holt-Winters forecasts, spend alerts | Holt-Winters WAPE 3.97% vs. seasonal-naive 4.27%; 2 months (Jul, Oct 2026) exceed the training-calibrated alert threshold |
+| [05 – NLP Clause Classification](notebooks/05_nlp_contract_classification.ipynb) | TF-IDF with Naive Bayes, Logistic Regression, Linear SVM; contract-grouped split | Macro F1 = 1.00 on held-out contracts (template-based text, so optimistic) |
+| [06 – Integrated Compliance Audit](notebooks/06_integrated_contract_compliance.ipynb) | Clause classification → term extraction → reconciliation → invoice audit → vendor report | Extracted terms match the contract master for 20/20 contracts. The rate audit flags 1,882 overbilled and 844 underbilled invoices. Other controls flag 43 duplicates, 692 late payments, and 64 over-cap contract-months; 3,718 invoices (43%) need review in total. Reports go to `outputs/` |
 
-Synthetic data enables experimentation without exposing confidential vendor or financial information.
+## Methodology highlights
 
-## 5. Methodology
+- **Leakage control:** `ExpectedAmount`, `BillingDifference`, `PercentageDifference`, and the labels are excluded from model inputs. A separate "pre-invoice" experiment uses only information available before an invoice arrives.
+- **Honest evaluation:** chronological split (train 2024–2025, test 2026) for tabular and time-series models. Contract-grouped split for NLP. Every model is compared against a majority/naive baseline *and* a transparent business rule.
+- **Imbalance-aware metrics:** macro F1, balanced accuracy, and per-class recall alongside accuracy. MAE/RMSE/R² and WAPE for regression and forecasting.
+- **Separation of concerns:** ML classifies text and forecasts spend. Explicit, auditable rules decide compliance.
 
-### Exploratory Data Analysis (EDA)
+## Findings and recommendations
 
-Explore dataset distributions, missing values, correlations, and potential compliance patterns.
+1. **Use rules for rate compliance.** The contract-rate check is exact, transparent, and outperforms every ML model on this task.
+2. **Use ML where rules are hard to write.** Clause classification routes contract text to the correct extraction logic. Forecasting supports budgeting and highlights unusual months for review.
+3. **Audit dimensions separately.** Rate deviations, duplicate invoices, late payments, and monthly-cap breaches are distinct controls and should not be merged into one label.
+4. **Prioritize by exposure.** Azure Services, Deloitte, and Databricks carry the largest simulated overbilling exposure.
+5. **Watch year-end caps.** Most monthly-cap breaches fall in Q4, when service volume rises about 22%. Caps or approvals should be planned around the seasonal surge.
 
-### Classification
+## Limitations
 
-Investigate supervised machine learning techniques for predicting whether vendor transactions comply with contractual requirements.
+- Data are synthetic. Labels, seasonality, spikes, and duplicates were injected by the generator, so results show methodology, not real-world performance.
+- Contract clauses come from repeated templates generated from the same contract table. NLP scores and extraction agreement are therefore optimistic and are internal consistency checks.
+- The ±5% tolerance, monthly caps (about 1.3× typical monthly contracted volume), and the 8% late-payment rate are simulated settings. They would need recalibration on real contracts and payment data.
+- `DuplicateOfInvoiceID` is a ground-truth flag that would not exist in production.
 
-### Regression Analysis
+## Next steps
 
-Analyze relationships between financial variables and potential compliance-related costs.
+- Validate on real (anonymized) contracts and invoices with independently labelled discrepancies.
+- Build a production duplicate detector (vendor + period + amount + line-item similarity).
+- Extract terms from longer, more varied contract documents. Optionally add retrieval-augmented generation (RAG) for contract Q&A.
+- Add vendor-history features (lagged error rates) for prospective risk scoring.
 
-### Time-Series Analysis
+## Requirements
 
-Explore historical patterns and forecasting approaches for vendor compliance metrics.
-
-### Natural Language Processing
-
-Apply NLP techniques to analyze and classify contract clauses.
-
-### Integrated Compliance Analysis
-
-Connect extracted contract terms with invoice records to evaluate potential compliance discrepancies.
-
-## 6. Technologies Used
-
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Natural Language Processing
-
-## 7. Repository Structure
-
-- **data/**: Synthetic vendor, contract, and invoice datasets.
-- **notebooks/**: Jupyter notebooks containing analysis and machine learning experiments.
-- **scripts/**: Reserved for future standalone Python scripts.
-- **reports/**: Capstone documentation and final report.
-- **models/**: Directory for saved machine learning models, if applicable.
-- **images/**: Charts and visualizations, if exported.
-
-## 8. Model Evaluation
-
-Depending on the analytical task, the project considers evaluation metrics such as:
-
-**Classification**
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC AUC
-
-**Regression**
-- Mean Absolute Error (MAE)
-- Mean Squared Error (MSE)
-- R-squared
-
-**Time-Series Forecasting**
-- MAE
-- RMSE
-
-Actual evaluation results should be reviewed in the corresponding Jupyter notebooks.
-
-## 9. Business Value
-
-This project demonstrates how data science techniques can support vendor contract management by:
-
-- Improving visibility into potential compliance issues.
-- Supporting invoice discrepancy detection.
-- Reducing reliance on manual analysis.
-- Providing insights into vendor performance.
-- Enabling more proactive compliance monitoring.
-
-## 10. Limitations and Future Improvements
-
-Because the project uses synthetic data, its findings should not be interpreted as validated production performance.
-
-Potential future enhancements include:
-
-- Testing with appropriately governed real-world datasets.
-- Expanding NLP-based contract term extraction.
-- Improving model evaluation and explainability.
-- Developing interactive compliance dashboards.
-- Integrating automated monitoring and alerts.
-
-## 11. Conclusion
-
-This capstone explores the application of machine learning, statistical analysis, and natural language processing to vendor contract compliance.
-
-It provides a foundation for investigating automated contract analysis, invoice validation, and data-driven vendor risk management.
-
----
-
-**Author:** Walaa Elcott  
-**Program:** UC Berkeley Professional Certificate in Machine Learning and Artificial Intelligence
-
-## How to Run This Project
-
-1. Download or clone this GitHub repository.
-2. Install Python and Jupyter Notebook.
-3. Install the Python libraries required by the notebooks.
-4. Open the `notebooks` folder.
-5. Launch the desired `.ipynb` notebook.
-6. Update dataset paths if necessary.
-7. Run the notebook cells sequentially.
-
-The project uses synthetic datasets located in the `data` folder.
+Python 3.10+ with the packages in [`requirements.txt`](requirements.txt). All notebooks were verified with a clean Restart & Run All (no errors or warnings) using Python 3.14, pandas 3.0, scikit-learn 1.9, and statsmodels 0.15.
